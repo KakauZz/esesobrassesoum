@@ -364,6 +364,13 @@
    "horario": "2026-11-29T18:04:00-03:00",
    "id": "17982206307159833",
    "obs": "Windsor create_video_post (agenda 18h, rodada 18h); comentario 18104071775537910; story 17922224088533222"
+  },
+  {
+   "episodio": "carrossel-2026-11-29",
+   "rede": "instagram",
+   "horario": "2026-11-29T20:00:00-03:00",
+   "id": "17918493138557870",
+   "obs": "Windsor create_carousel_post 'QUAL MATHEUS É VOCÊ (7h)' (agenda 20h); comentario 18042534929653008"
   }
  ]
 }
