@@ -350,6 +350,13 @@
    "horario": "2026-11-29T18:00:00-03:00",
    "id": "buffer 6b0c2322d3271b9fa2202c9d",
    "obs": "Buffer customScheduled 18h (agendado às 10h05)"
+  },
+  {
+   "episodio": "s3ep04",
+   "rede": "youtube",
+   "horario": "2026-11-29T18:00:00-03:00",
+   "id": "AscxeT6hKUU",
+   "obs": "API oficial (workflow postar-youtube), publish_at 21:00Z"
   }
  ]
 }
