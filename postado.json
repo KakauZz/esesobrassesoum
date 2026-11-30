@@ -371,6 +371,13 @@
    "horario": "2026-11-29T20:00:00-03:00",
    "id": "17918493138557870",
    "obs": "Windsor create_carousel_post 'QUAL MATHEUS É VOCÊ (7h)' (agenda 20h); comentario 18042534929653008"
+  },
+  {
+   "episodio": "s3ep05",
+   "rede": "tiktok",
+   "horario": "2026-11-30T18:00:00-03:00",
+   "id": "buffer 6b0d768bb4a6658092d192db",
+   "obs": "Buffer customScheduled 18h (agendado às 10h13)"
   }
  ]
 }
