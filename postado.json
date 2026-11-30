@@ -385,6 +385,13 @@
    "horario": "2026-11-30T18:00:00-03:00",
    "id": "pMva6M428UA",
    "obs": "API oficial (workflow postar-youtube), publish_at 21:00Z"
+  },
+  {
+   "episodio": "s3ep05",
+   "rede": "instagram",
+   "horario": "2026-11-30T18:05:00-03:00",
+   "id": "17969462024982870",
+   "obs": "Windsor create_video_post (agenda 18h, rodada 18h); comentario 17973418491193595; story 18138621046741049"
   }
  ]
 }
