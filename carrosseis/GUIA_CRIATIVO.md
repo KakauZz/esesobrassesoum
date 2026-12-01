@@ -1,3 +1,5 @@
+> ⛔ **INSTAGRAM PAUSADO (01/12): a conta foi RESTRITA pelo Instagram.** Não publique, não comente, não responda comentários e não poste story no Instagram (nem pela Agenda, nem pelo episódio diário) até o Kakau avisar que a restrição saiu. TikTok e YouTube seguem normais. Itens de Instagram ficam com "feito": "pausado".
+
 # Carrossel criativo diário (20h, depois do episódio das 18h)
 
 Objetivo: post interativo que faz a pessoa querer ir no PERFIL conhecer o Matheuzinho. NÃO precisa ser sobre a série. Sempre leve, divertido, sem terror, sem morte, nada de política/religião.
