@@ -1,4 +1,4 @@
-> ⛔ **INSTAGRAM PAUSADO (01/12): a conta foi RESTRITA pelo Instagram.** Não publique, não comente, não responda comentários e não poste story no Instagram (nem pela Agenda, nem pelo episódio diário) até o Kakau avisar que a restrição saiu. TikTok e YouTube seguem normais. Itens de Instagram ficam com "feito": "pausado".
+> ⚠️ **INSTAGRAM EM MODO LEVE (01/12: a conta ficou restrita por algumas horas e já voltou).** No Instagram faça SÓ: o vídeo do episódio + 1 primeiro comentário. NÃO responda comentários automaticamente, NÃO poste story e poste carrossel no máximo em dias alternados. Se der erro de "restricted", pare na hora, marque "pausado" e avise o Kakau.
 
 # Carrossel criativo diário (20h, depois do episódio das 18h)
 
