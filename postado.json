@@ -392,6 +392,13 @@
    "horario": "2026-11-30T18:05:00-03:00",
    "id": "17969462024982870",
    "obs": "Windsor create_video_post (agenda 18h, rodada 18h); comentario 17973418491193595; story 18138621046741049"
+  },
+  {
+   "episodio": "s3ep06",
+   "rede": "tiktok",
+   "horario": "2026-12-01T18:00:00-03:00",
+   "id": "buffer 6b0ec62660d7b9f2f6aa8cf1",
+   "obs": "Buffer customScheduled 18h (agendado às 10h05)"
   }
  ]
 }
