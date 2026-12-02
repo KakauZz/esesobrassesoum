@@ -419,6 +419,13 @@
    "horario": "2026-12-02T18:00:00-03:00",
    "id": "buffer 6b1017bc35fdc3d8fec80aa0",
    "obs": "Buffer customScheduled 18h (agendado às 10h06)"
+  },
+  {
+   "episodio": "s3ep07",
+   "rede": "youtube",
+   "horario": "2026-12-02T18:00:00-03:00",
+   "id": "RTfADQAnyw8",
+   "obs": "API oficial (workflow postar-youtube), publish_at 21:00Z"
   }
  ]
 }
