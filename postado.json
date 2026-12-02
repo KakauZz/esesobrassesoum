@@ -412,6 +412,13 @@
    "rede": "instagram",
    "horario": "2026-12-01T18:25:00-03:00",
    "id": "17890051410652894"
+  },
+  {
+   "episodio": "s3ep07",
+   "rede": "tiktok",
+   "horario": "2026-12-02T18:00:00-03:00",
+   "id": "buffer 6b1017bc35fdc3d8fec80aa0",
+   "obs": "Buffer customScheduled 18h (agendado às 10h06)"
   }
  ]
 }
