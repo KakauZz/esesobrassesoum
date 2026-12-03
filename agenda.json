@@ -183,5 +183,16 @@
     "feito": true,
     "obs": "modo leve: só vídeo + 1º comentário, sem story",
     "id": "18040304378905892"
+  },
+  {
+    "quando": "2026-12-03T18:00",
+    "rede": "instagram",
+    "tipo": "video",
+    "episodio": "s3ep08",
+    "video_url": "https://raw.githubusercontent.com/KakauZz/esesobrassesoum/42071f7295df9e4f54f53472b45853977812a9ee/videos/s3ep08_final.mp4",
+    "legenda": "Ele disse SIM… sem saber a pergunta 😳📼 EP. 8 — TEMPORADA 3\nVenceu a B em todas as redes: ele disse sim antes de ouvir a pergunta!\nComenta A ou B 👇 A) guardar a fita na gaveta · B) mandar a fita pra rádio do bairro\nAchou a pista escondida no gravador? 👀\nSegue pra ver o EP. 9 amanhã às 18h 👆\n#matheusvocedecide #mensagemdofuturo #serieanimada #vocedecide #banda #fitacassete #suspense #animacao #historia #reels #viral",
+    "comentario": "E você: esconderia a fita ou mostraria pro bairro inteiro? 📼 A ou B? 👇",
+    "feito": false,
+    "obs": "modo leve: só vídeo + 1º comentário, sem story"
   }
 ]
