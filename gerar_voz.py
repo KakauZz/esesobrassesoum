@@ -74,15 +74,19 @@ def main(pasta):
     dp = os.path.join(pasta, "direcao.txt")
     D = [l.strip() for l in open(dp, encoding="utf-8")] if os.path.exists(dp) else []
     direcao = "\n".join(D)
-    texto = ESTILO + ("\nDireção por fala (na ordem):\n" + direcao if direcao else "") + "\nTEXTO:\n\n" + "\n\n".join(F)
+    # pastas podem trocar voz/estilo (ex.: canal infantil) com voz.txt e estilo.txt; sem eles = voz da série
+    vp, ep = os.path.join(pasta, "voz.txt"), os.path.join(pasta, "estilo.txt")
+    voz = open(vp, encoding="utf-8").read().strip() if os.path.exists(vp) else VOZ
+    estilo = open(ep, encoding="utf-8").read().strip() if os.path.exists(ep) else ESTILO
+    texto = estilo + ("\nDireção por fala (na ordem):\n" + direcao if direcao else "") + "\nTEXTO:\n\n" + "\n\n".join(F)
 
     # 1) voz
     body = {"contents": [{"parts": [{"text": texto}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
-                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ}}}}}
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
     melhor = None
     for tent in range(4):
-        d = com_rodizio(lambda k: chamar(MODELO_TTS, body, k), "voz Sadachbia")
+        d = com_rodizio(lambda k: chamar(MODELO_TTS, body, k), f"voz {voz}")
         pcm_t = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
         med, pior = sonoridade(pcm_t)
         print(f"checagem de sussurro (tentativa {tent+1}): média {med:.2f}, pior trecho {pior:.2f}", flush=True)
