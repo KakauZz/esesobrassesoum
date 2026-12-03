@@ -1,0 +1,36 @@
+1. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): IMPACTO MÁXIMO desde a primeira palavra, "Imagine" muito forte, peso em "sim"
+2. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte e animado, anunciando o resultado, peso em "venceu a B"
+3. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): firme, com energia, peso em "bate na porta"
+4. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte, suspense animado, deixando no ar
+5. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): alto e empolgado, gritando como o Matheus, peso em "sim"
+6. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): falando como a Júlia, rindo e forte, peso em "nem sabe"
+7. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): falando como a Júlia, animada e forte, peso em "gravar"
+8. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): intrigado e forte, peso em "gravador antigo"
+9. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): falando como a Júlia, orgulhosa e forte, peso em "fita"
+10. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): surpreso e forte, peso em "fita"
+11. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): misterioso mas forte, pergunta direta, peso em "já sabia"
+12. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): empolgado e forte, peso em "gravando"
+13. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): animado e forte, virada engraçada em "até o gato"
+14. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): alto e engraçado, peso em "Miau"
+15. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): firme e animado, decidido
+16. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte e com energia, peso em "dois"
+17. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): vibrante e forte, peso em "Perfeito"
+18. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte e emocionante, peso em "a nossa música"
+19. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): firme e caloroso, peso em "guarda você"
+20. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): falando com quem assiste, forte e direto, peso em "Comenta"
+21. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte, tenso, peso em "vibra"
+22. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): lendo a mensagem, sério e direto, peso em "vou te contar" [carta]
+23. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): lendo a mensagem, firme e sério, peso em "essa fita" [carta]
+24. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): lendo a mensagem, firme, peso em "bobagem" e "acabou" [carta]
+25. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): lendo a mensagem, firme e sincero, peso em "nunca mais" [carta]
+26. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): revelação forte, peso em "medo"
+27. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): firme e intrigado, peso em "fita" e "violão"
+28. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte, tenso, peso em "de novo"
+29. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte, suspense firme, peso em "o outro"
+30. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): lendo a mensagem, firme e intenso, peso em "não te contou tudo" [carta]
+31. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): lendo a mensagem, forte e urgente, peso em "desistiu" e "rádio" [carta]
+32. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): forte, contrastando os dois, peso em "esconder" e "bairro inteiro"
+33. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): pergunta forte que faz pensar, peso em "sofrer" e "viver"
+34. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): claro e forte, opção A
+35. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): claro e forte, opção B
+36. VOZ FIRME, ALTA E PRESENTE (nunca sussurrar, nunca baixar o volume): chamada forte e animada, peso em "Comenta"
