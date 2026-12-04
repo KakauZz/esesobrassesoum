@@ -454,6 +454,20 @@
       "horario": "2026-12-03T18:04:00-03:00",
       "id": "18352223278252859",
       "obs": "Windsor create_video_post (agenda 18h, rodada 18h); comentario 18137003437809370; modo leve sem story"
+    },
+    {
+      "episodio": "s3ep09",
+      "rede": "tiktok",
+      "horario": "2026-12-04T18:00:00-03:00",
+      "id": "buffer 6b12ba259968a0dd86949d1c",
+      "obs": "Buffer customScheduled 18h (agendado às 10h03)"
+    },
+    {
+      "episodio": "s3ep09",
+      "rede": "youtube",
+      "horario": "2026-12-04T18:00:00-03:00",
+      "id": "RG7KSZFuLdw",
+      "obs": "API oficial (workflow postar-youtube), publish_at 21:00Z"
     }
   ]
 }
