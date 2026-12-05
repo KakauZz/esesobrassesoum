@@ -30,6 +30,13 @@ creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
                     client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
                     scopes=None)
 yt = build("youtube", "v3", credentials=creds)
+if a.publish_at.startswith("comentarios:"):
+    for vid in a.publish_at[12:].split(","):
+        r = yt.commentThreads().list(part="snippet", videoId=vid.strip(), maxResults=100, textFormat="plainText").execute()
+        for it in r.get("items", []):
+            sn = it["snippet"]["topLevelComment"]["snippet"]
+            print("COMENTARIO", vid.strip(), sn.get("publishedAt"), json.dumps(sn.get("authorDisplayName")), json.dumps(sn.get("textDisplay")))
+    sys.exit(0)
 if a.publish_at.startswith("apagar:"):
     for vid in a.publish_at[7:].split(","):
         yt.videos().delete(id=vid.strip()).execute(); print("APAGADO", vid.strip())
