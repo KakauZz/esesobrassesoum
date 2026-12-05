@@ -37,8 +37,8 @@ function EP10(t){const L=window.LINES;const st=i=>i===0?0:L[i].a-.12;const en=i=
   case 7:{fRect(0,0,W,H,'#ff7a33');tzRays(540,1000,t,'rgba(255,255,255,1)',.07);matheus5(540,2200,1.75,{t,expr:p<.5?'envergonhado':'feliz',blink:bl(2),talk:1});
     if(p<.5)e1Bubble(540,640,1.5,['Desculpa. A ficha','só tinha UMA linha...'],0,seg(u,.05,.3),'MATHEUS');
     else e1Bubble(540,640,1.6,['...mas a música','é NOSSA.'],0,seg(p,.5,.62),'MATHEUS');break}
-  case 8:{fRect(0,0,540,H,'#ff7a33');fRect(540,0,540,H,'#6a3fb5');matheus5(290,2150,1.5,{t,expr:'envergonhado',blink:bl(3)});
-    e5Julia(800,2150,1.5,{t,expr:p<.5?'desconfiado':'feliz',blink:bl(5)});
+  case 8:{fRect(0,0,540,H,'#ff7a33');fRect(540,0,540,H,'#6a3fb5');matheus5(290,1900,1.45,{t,expr:'envergonhado',blink:bl(3)});
+    e5Julia(800,1900,1.45,{t,expr:p<.6?'desconfiado':'feliz',blink:bl(5),armL:[20,-120,'fist'],armR:[20,-120,'fist']});
     e1Bubble(780,700,1.5,['Então...','CONSERTA.'],1,seg(u,.1,.4),'JÚLIA');break}
   case 9:{const z=lerp(1,1.12,eIO(p));ctx.translate(540,1400);ctx.scale(z,z);ctx.translate(-540,-1400);e9Station(t,{});
     matheus5(380,1640,.95,{t,expr:'feliz',blink:bl(2)});e5Julia(600,1640,.95,{t,expr:'feliz',blink:bl(4)});
@@ -49,8 +49,8 @@ function EP10(t){const L=window.LINES;const st=i=>i===0?0:L[i].a-.12;const en=i=
     e1Bubble(540,600,1.4,['CORREÇÃO! A nossa','música é da banda','Acordes e Teclas:','JÚLIA e MATHEUS!'],0,seg(u,.05,.3),'📻 LOCUTOR · RÁDIO VILA');
     if(p>.6)e7Banner(540,1040,.8,seg(p,.6,.8),t);if(p>.7)tzConfetti(u-D*.7,13,40);break}
   case 12:{fRect(0,0,W,H,'#3ddc97');tzRays(540,1000,t,'rgba(255,255,255,1)',.09);const pu=Math.max(0,Math.sin(seg(p,.3,.6)*Math.PI));
-    matheus5(330+pu*-25,2150,1.45,{t,expr:'rindo',blink:bl(2)});e5Julia(770,2150,1.45,Object.assign({t,expr:'rindo',blink:bl(4)},pu>.05?{armR:[150+pu*30,-10,'fist']}:{}));
-    if(pu>.5)txtC('POF!',470,1150,'900 90px Oswald','#fff');tzTitle('PERDOADO? 😅',380,seg(u,.05,.3),104,'#fff');break}
+    matheus5(400-pu*20,1900,1.4,{t,expr:'rindo',blink:bl(2)});e5Julia(720,1900,1.4,Object.assign({t,expr:'rindo',blink:bl(4)},pu>.05?{armL:[90,-5,'fist']}:{}));
+    if(pu>.5)txtC('POF!',520,1050,'900 90px Oswald','#fff');tzTitle('PERDOADO? 😅',380,seg(u,.05,.3),104,'#fff');break}
   case 13:{fRect(0,0,W,H,'#ff7a33');tzRays(540,900,t,'rgba(255,255,255,1)',.08);matheus5(540,2250,2.0,{t,expr:'feliz',blink:bl(2),talk:1,armR:[80,-5,'point']});
     tzTitle('E VOCÊ?',360,seg(u,.05,.3),150,'#fff');tzKicker('JÁ PEDIU DESCULPA EM PÚBLICO?',540,seg(u,.35,.6),'#16161c');break}
   case 14:{e10Sala(t,{day:1,m:{expr:'pensativo',blink:bl(3)}});const q=easeOut(seg(p,.2,.8));ctx.save();ctx.translate(lerp(760,540,q),lerp(1450,1050,q));
