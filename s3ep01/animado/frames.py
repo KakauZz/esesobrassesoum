@@ -6,7 +6,7 @@ L=json.load(open(sys.argv[1]))
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={"width":1080,"height":1920})
     pg.add_init_script("window.__RENDER__=true;window.NO_TITLES=true");pg.goto("file:///home/claude/esesobrassesoum/ep10/animado/animacao.html")
-    pg.evaluate("Promise.all([document.fonts.load('700 100px Oswald'),document.fonts.load('900 40px Inter'),document.fonts.load('600 20px Inter'),document.fonts.load('800 20px Inter')])");pg.wait_for_timeout(600)
+    pg.evaluate("Promise.all([document.fonts.load('700 100px Oswald'),document.fonts.load('900 40px Inter'),document.fonts.load('600 20px Inter'),document.fonts.load('800 20px Inter'),document.fonts.load('700 60px Caveat')])");pg.wait_for_timeout(600)
     pg.add_script_tag(content=open('/tmp/m5.js').read());pg.add_script_tag(content=open('/tmp/s3/teaser.js').read())
     for x in os.environ.get('EXTRA','').split():pg.add_script_tag(content=open(x).read())
     FN=os.environ.get('FN','TZ');MK=os.environ.get('MK','{}');pg.evaluate(f'window.MK={MK}')
