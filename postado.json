@@ -475,6 +475,13 @@
       "horario": "2026-12-04T18:04:00-03:00",
       "id": "18092531885317262",
       "obs": "Windsor create_video_post (agenda 18h, rodada 18h); modo leve sem story"
+    },
+    {
+      "episodio": "s3ep10",
+      "rede": "tiktok",
+      "horario": "2026-12-05T18:00:00-03:00",
+      "id": "buffer 6b140d18a0f36ef161dbde99",
+      "obs": "Buffer customScheduled 18h (agendado às 10h09); FINAL T3"
     }
   ]
 }
