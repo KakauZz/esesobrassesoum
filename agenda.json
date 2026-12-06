@@ -221,5 +221,16 @@
     "obs": "postado 05/12 ~20h10 após reconexão do Instagram (atrasado ~2h, dentro da janela); sem story (modo leve)",
     "id": "17950070724363240",
     "comentario_id": "18195023275405928"
+  },
+  {
+    "quando": "2026-12-06T18:00",
+    "rede": "instagram",
+    "tipo": "video",
+    "episodio": "s4ep01",
+    "video_url": "https://raw.githubusercontent.com/KakauZz/esesobrassesoum/c280637fc18a3ba569ab94ea9f2738ed73a844ee/videos/s4ep01_final.mp4",
+    "legenda": "E se você ouvisse o que o seu chefe PENSA? 😳💭 EP. 1 — TEMPORADA NOVA!\nEle vai demitir alguém da equipe... e o Matheus ouviu tudo.\nComenta A ou B 👇 A) usar o que ouviu e levar a ideia pro chefe · B) contar a dica pro Dudu e deixar ele apresentar\nRepara no que o chefe faz com a orelha 👀\nSegue pra ver o EP. 2 amanhã às 18h 👆\n#matheusvocedecide #pensamento #serieanimada #vocedecide #chefe #trabalho #animacao #historia #plottwist #reels #viral",
+    "comentario": "Se você ouvisse o pensamento do seu chefe... ia querer saber? 👀 E o Matheus: A ou B? 👇",
+    "feito": false,
+    "obs": "modo leve: só vídeo + 1º comentário, sem story"
   }
 ]
